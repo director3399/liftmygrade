@@ -3159,4 +3159,201 @@ export const blogs: BlogPost[] = [
       </div>
     `
   }
+,
+  {
+    id: "41",
+    slug: "fake-citations-thesis-reference-check",
+    title: "How to Check Whether the References in Your Thesis Are Real: A 10-Minute Audit After the IEEE Retractions",
+    metaTitle: "Check References in Thesis: 10-Minute Audit | LiftmyGrade",
+    excerpt: "Check references in thesis drafts with a free 10-minute, four-door audit. Catch fake or retracted citations before your examiner does. Read the guide.",
+    author: "LiftmyGrade Editorial",
+    authorRole: "Admissions Strategy Team",
+    authorImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200",
+    category: "Thesis & Dissertation",
+    coverImage: "/blog/blog-41.webp",
+    date: "December 1, 2026",
+    content: `
+      <span class="inline-block bg-[#eaf8f1] text-[#117a52] text-xs font-bold font-sans px-3 py-1 rounded-full tracking-wide uppercase mb-4">THESIS &amp; DISSERTATION · RESEARCH INTEGRITY</span>
+
+      <div class="border-l-4 border-[#e8a13a] bg-[#fff6e6] p-5 rounded-r-xl my-6 text-lg text-neutral-800 leading-relaxed font-serif">
+        <p><strong>Here is the uncomfortable truth about your thesis: a reference that never existed scores 0% on every plagiarism checker.</strong> No copied text, no match, no red highlight. A spotless similarity report, a fabricated source, and then your examiner clicks the link and finds nothing there.</p>
+      </div>
+
+      <p class="mb-4 text-neutral-700 leading-relaxed">This is no longer hypothetical. In November 2026, IEEE announced it was retracting roughly 1,400 conference papers after an outside study tied them to authorship-for-sale ads. That study recorded more than 4,000 such ads across over 200 channels on Telegram, WhatsApp and Facebook. In the same weeks, a study of biomedical papers counted 4,046 fabricated citations across 2,810 papers. Editors, supervisors and examiners are now asking a question your university software never did: do these sources exist?</p>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">You can answer it first. The audit below is the fastest way we know to <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">check references in thesis</a> without a paid tool. It takes ten minutes, and it tells you whether your list is safe to submit.</p>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#117a52] uppercase mb-1">Quick Answer</span>
+        <p>Audit ten of your riskiest references through four doors: <strong>it opens, the details match, the journal is real, and it has not been retracted</strong>. Zero failures means your list is probably healthy. One or two means repair them and audit ten more. Three or more, or a pattern, means audit the whole list.</p>
+      </div>
+
+      <figure class="my-8">
+        <img src="/blog/blog-41-2.webp" alt="Similarity checks catch copied text but miss invented sources; only a reference audit confirms each citation exists." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">What each check can see: similarity software reads your text, an audit looks at your sources.</figcaption>
+      </figure>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why a clean plagiarism report proves nothing about your references</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Most scholars chase one number: a low similarity score. Every editing shop and every forum thread competes on it. It is the most crowded question in academic support, and it is the wrong place to stop.</p>
+      <p class="mb-4 text-neutral-700 leading-relaxed">A similarity checker compares your words with text that already exists. An AI-invented reference has nothing to compare against. The title sounds right, the authors are often real people in the right field, the journal is real, and the DOI looks plausible. It sails through. The risk sits in a corner nobody guards: whether the source is real in the first place.</p>
+      <p class="mb-4 text-neutral-700 leading-relaxed">The numbers show how quiet the problem is. In the November 2026 biomedical study, 91% of the papers containing <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">fake citations</a> had only one or two, and more than 98% of them had received no correction, retraction or expression of concern. One bad reference is easy to miss and easy to wave off. It is also enough to make an examiner wonder about the other hundred and fifty.</p>
+      <p class="mb-4 text-neutral-700 leading-relaxed">It rarely takes a dishonest scholar, either. In one case reported in November 2026, a research team used an AI tool only to merge their files into a single PDF. The tool slipped in a citation of its own that led nowhere, and an editor caught it. In Korea, eleven references in a published paper turned out to be invented by AI, and the authors withdrew the study.</p>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Picture the week before you submit. Your supervisor reads Chapter 2 and leaves one line in the margin: "Cannot find reference 47. Where is this from?" You open your list and recognise the topic but not the source. It sits in a batch of citations an AI tool helped you format back in March. Now you are hunting for a paper at midnight, and your supervisor is wondering which of the other 150 entries to doubt. (An illustrative scene, but a familiar one.) The gap between that night and a calm one is an hour of checking, done early.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">The lesson: you do not have to cheat to end up with a citation that fails. You only have to trust a tool without opening the link.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">The 10-minute audit: four doors every reference must walk through</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">A thesis can hold dozens or even hundreds of references, so ten minutes will not clear them all. It does not need to. Audit the ten riskiest and the result tells you whether the rest of the list deserves your trust. Think of this <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">reference list audit</a> as a smoke test for your bibliography. Here is the whole audit at a glance.</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-neutral-200 text-sm rounded-xl overflow-hidden">
+          <thead>
+            <tr class="bg-[#0f2a4a] text-white">
+              <th class="p-3.5 font-bold">Door</th>
+              <th class="p-3.5 font-bold">The question</th>
+              <th class="p-3.5 font-bold">Where to look</th>
+              <th class="p-3.5 font-bold">Minutes</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-neutral-200 text-neutral-700">
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">1</td>
+              <td class="p-3.5">Does it open?</td>
+              <td class="p-3.5">doi.org, or the exact title on Google Scholar</td>
+              <td class="p-3.5">2 to 4</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">2</td>
+              <td class="p-3.5">Do the details match?</td>
+              <td class="p-3.5">Publisher page against your list</td>
+              <td class="p-3.5">4 to 6</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">3</td>
+              <td class="p-3.5">Is the journal real?</td>
+              <td class="p-3.5">Journal page ISSN, then Scopus or DOAJ</td>
+              <td class="p-3.5">6 to 8</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">4</td>
+              <td class="p-3.5">Is it still standing?</td>
+              <td class="p-3.5">Publisher notice, Retraction Watch Database</td>
+              <td class="p-3.5">8 to 10</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-neutral-500 italic mb-6">Times are a guide for a sample of ten references, not for the whole list.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Minutes 0 to 2: pick your ten suspects</h3>
+      <p class="mb-3 text-neutral-700 leading-relaxed">Copy these into a fresh document, one per line:</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2 text-neutral-700">
+        <li>References an AI tool suggested, formatted or "tidied"</li>
+        <li>References with no DOI</li>
+        <li>References you cannot remember reading</li>
+        <li>References you copied from another paper's list instead of from the source itself</li>
+      </ul>
+      <p class="mb-6 text-neutral-700 leading-relaxed">AI-invented references tend to hide in predictable places: the background paragraphs of a literature review, where a general claim needs a citation; sentences ending in a tidy "(Author, Year)" you do not remember writing; and entries with round, generic titles. Start your ten there.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Door 1, minutes 2 to 4: does it open?</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed"><a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">DOI verification</a> takes seconds. Paste the DOI after <code class="bg-neutral-100 px-1.5 py-0.5 rounded text-sm">https://doi.org/</code> and you should land on the publisher's page for that exact paper. No DOI? Search the full title in quotation marks, then check the publisher's site. If nothing opens and nothing turns up, mark the reference as failed.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Door 2, minutes 4 to 6: do the details match?</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Compare the authors, year, journal, volume and page numbers on the page with what is in your list. AI tools often stitch real authors to an invented title, or attach a real title to the wrong year. Any mismatch is a fail, even if a similar paper exists somewhere.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Door 3, minutes 6 to 8: is the journal real?</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Open the journal's own page and check its ISSN. Then confirm its indexing in the index itself, such as the Scopus source list or DOAJ, instead of trusting a badge on the journal's website. A journal that exists only as a name in your list is a fail.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Door 4, minutes 8 to 10: is it still standing?</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">A <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">retracted paper check</a> takes two minutes. Look for a "Retracted" or "Correction" notice on the publisher page, then search the title in the Retraction Watch Database. Citing a retracted paper is not automatically wrong, because you may be discussing the retraction itself. Citing it as supporting evidence is.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-41-1.webp" alt="Four checks in ten minutes: the DOI opens, details match, the journal is real, and the paper is not retracted." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">The audit clock: two minutes choosing ten references, then two minutes on each door.</figcaption>
+      </figure>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Score it</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Ten out of ten: your list is probably healthy. One or two failures: repair them, then audit ten more. Three or more failures, or any pattern, such as every failure coming from the chapter you wrote with AI help: audit the whole list. Errors cluster. In one paper from the biomedical study, 18 of 30 references were phony.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">The fifth question: does the source say what you claim?</h2>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Real references can still be misused. A paper can exist, open, match and stand, and still not say what your sentence says it says. For each of your ten, read the abstract and the relevant section and ask: would the author agree with how I used this? Examiners ask exactly this question, so ask it before they do.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">When a reference fails: what to do, and what not to do</h2>
+      <ul class="list-disc pl-6 mb-6 space-y-2 text-neutral-700">
+        <li>Replace it with a source you have actually opened and read.</li>
+        <li>Rewrite the sentence if the real source says something different.</li>
+        <li>If an AI tool introduced the reference, tell your supervisor and check your university's declaration form. Our guide to <a href="https://www.liftmygrade.com/blogs/thesis-ai-use-disclosure-statement" class="text-blue-600 underline font-medium hover:text-blue-800">declaring AI use in a thesis</a> explains what to state.</li>
+        <li>Keep a short note of what you checked and when. If anyone ever asks, that note is your answer.</li>
+      </ul>
+
+      <div class="bg-[#eef3fb] border border-[#2f5fb3] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#2f5fb3] uppercase mb-2">Copy-Paste Message to Your Supervisor</span>
+        <blockquote class="italic border-l-2 border-[#2f5fb3] pl-4 text-neutral-700 font-serif">
+          "Dear Professor, while checking my reference list I found that reference [number] could not be verified. It was suggested by an AI tool. I have replaced it with [source], which I have read, and I am now auditing the other references. I will note the AI use in my declaration."
+        </blockquote>
+      </div>
+
+      <div class="bg-[#fdeeee] border border-[#d9534f] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#d9534f] uppercase mb-1">Don't Do This</span>
+        <p>Don't tweak a failed reference's authors, year or title until it matches a paper you have never opened. Replace it with a source you have read, or remove the claim it supported.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">The printable checklist</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Save the sheet below, print it, and tick one row per reference. Five boxes, ten rows, about ten minutes.</p>
+
+      <figure class="my-8 max-w-2xl mx-auto">
+        <img src="/blog/blog-41-3.webp" alt="A printable tick-sheet for ten sampled references: opens, matches, real journal, not retracted, supports your claim." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Tick every box for each sampled reference. Any empty box is a failure to fix.</figcaption>
+      </figure>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why we built this into how we edit theses</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Most thesis support competes on grammar, formatting and a lower similarity score. All useful, and all crowded. Almost none of it asks whether your sources are real. That is the gap we chose to work in.</p>
+      <p class="mb-4 text-neutral-700 leading-relaxed">At LiftMyGrade, every reference in a thesis we edit is verified, and every project comes with a reference/DOI verification report. We check that the DOI opens, the details match, the journal is real and the paper has not been retracted. We guide and strengthen your own draft. The ideas, the writing and the authorship stay yours. Curious how a project runs? See <a href="https://www.liftmygrade.com/how-we-work" class="text-blue-600 underline font-medium hover:text-blue-800">how we work</a>. If you want the ten-minute audit done by someone else, or a full <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">check references in thesis</a> of your list, <a href="https://www.liftmygrade.com/#contact" class="text-blue-600 underline font-medium hover:text-blue-800">book a free consultation</a> and send us your references.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">If a thesis chapter is heading to a journal, the <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20read%20your%20blog%20and%20I%20would%20like%20a%20Journal%20Fit%20Report%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-medium hover:text-blue-800">₹199 Journal Fit Report</a> checks how well your paper fits the journal you are considering, so you find out before you submit. For the rest of your final checks, our <a href="https://www.liftmygrade.com/blogs/thesis-submission-checklist" class="text-blue-600 underline font-medium hover:text-blue-800">thesis submission checklist</a> covers what examiners and offices look at.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Frequently asked questions</h2>
+      <div class="space-y-4 mb-8">
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How do I check if a reference is real?</h3>
+          <p class="text-neutral-700">Paste its DOI after doi.org/ and confirm you land on the right paper. If there is no DOI, search the exact title in quotation marks on Google Scholar and the publisher's site. Then compare authors, year and journal with your list. One reference takes about a minute.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How do I find out whether a cited paper was retracted?</h3>
+          <p class="text-neutral-700">Look for a retraction or correction notice on the publisher's page and search the title in the Retraction Watch Database. Databases such as PubMed also link retraction notices to the original article.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">Do examiners really check the reference list?</h3>
+          <p class="text-neutral-700">Practice varies by examiner and institution, and many will not check every entry. But a spot-check takes minutes, and one dead link is enough to make a reader doubt the rest. It is cheaper to find it yourself.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">What should I do if I find a fake citation in my draft?</h3>
+          <p class="text-neutral-700">Replace it with a source you have read, rewrite any sentence that depended on it, and tell your supervisor if an AI tool introduced it. Then audit ten more references, or the whole list if you find three or more failures.</p>
+        </div>
+      </div>
+
+      <div class="bg-[#0f2a4a] text-white p-6 rounded-2xl border border-[#0f2a4a] my-8 shadow-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#7ee0b4] mb-2">Not Sure Your Reference List Would Survive an Examiner's Click?</span>
+        <p class="mb-4 text-white/90 leading-relaxed">Book a free consultation and send us your list. We will tell you where you stand.</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://www.liftmygrade.com/#contact" class="inline-block bg-[#1fa971] text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-[#168a5c] transition-colors">Book a free consultation</a>
+          <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20read%20your%20blog%20and%20would%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" class="inline-block border border-[#7ee0b4] text-[#7ee0b4] px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-[#7ee0b4] hover:text-[#0f2a4a] transition-colors">Message us on WhatsApp</a>
+          <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20read%20your%20blog%20and%20I%20would%20like%20a%20Journal%20Fit%20Report%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="inline-block border border-white/40 text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-white/10 transition-colors">Get the ₹199 Journal Fit Report</a>
+        </div>
+      </div>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] p-5 rounded-xl my-6 text-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#117a52] mb-2">Keep Reading</span>
+        <div class="flex flex-wrap gap-x-3 gap-y-2 text-neutral-800">
+          <a href="https://www.liftmygrade.com/blogs/thesis-submission-checklist" class="text-blue-600 underline font-medium hover:text-blue-800">Thesis due before the winter break? The reverse-calendar method</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/thesis-ai-use-disclosure-statement" class="text-blue-600 underline font-medium hover:text-blue-800">How to declare AI use in your thesis</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">Explore all services</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-neutral-200 text-xs text-neutral-500">
+        <p><strong>Sources:</strong> <a href="https://www.nursing.columbia.edu/news/rise-citation-slop" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">The Rise of Citation Slop (Columbia University School of Nursing, 11 Nov 2026)</a> · <a href="https://www.koreajoongangdaily.com/korea/false-citing-paper-retractions-come-into-focus-as-ai-hallucinations-blur-academias-vision/12978055" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">Korea JoongAng Daily, 18 Nov 2026</a> · <a href="https://casrai.org/news/ieee-retracts-1400-conference-papers-paper-mill-2026" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">CASRAI on the IEEE retractions</a>.</p>
+      </div>
+    `
+  }
 ];
