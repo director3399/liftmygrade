@@ -3542,4 +3542,186 @@ export const blogs: BlogPost[] = [
       </div>
     `
   }
+,
+  {
+    id: "43",
+    slug: "ugc-net-phd-research-proposal-plan",
+    title: "UGC NET Done? A 6-Week Plan to Draft Your PhD Research Proposal While You Wait for Results",
+    metaTitle: "PhD Research Proposal After UGC NET: 6 Weeks | LiftmyGrade",
+    excerpt: "PhD research proposal after UGC NET: use the result gap for a 6-week plan, from idea note to a rehearsed draft. Start your proposal today.",
+    author: "LiftmyGrade Editorial",
+    authorRole: "Admissions Strategy Team",
+    authorImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200",
+    category: "PhD Research Proposal",
+    coverImage: "/blog/blog-43.webp",
+    date: "December 15, 2026",
+    content: `
+      <span class="inline-block bg-[#eaf8f1] text-[#117a52] text-xs font-bold font-sans px-3 py-1 rounded-full tracking-wide uppercase mb-4">PHD · RESEARCH PROPOSAL</span>
+
+      <div class="border-l-4 border-[#e8a13a] bg-[#fff6e6] p-5 rounded-r-xl my-6 text-lg text-neutral-800 leading-relaxed font-serif">
+        <p><strong>The six weeks after UGC NET are the quietest of your whole PhD journey, and most scholars spend them refreshing the result page.</strong> That is the mistake. The result will arrive around February 2027 whether you refresh or not. What will not arrive on its own is the document your interview panel may ask you to present: a proposal that shows you know what you want to study and why.</p>
+      </div>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">Every coaching page, answer-key post and forum thread fights over the exam itself. Almost nobody talks about the weeks after it. This is the <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">PhD research proposal after UGC NET</a>: six one-week stages, one page of output each, ready before the admission notices land.</p>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#117a52] uppercase mb-1">Quick Answer</span>
+        <p>Use the result gap to build your proposal in <strong>six one-week stages</strong>: idea note, literature map, research gap, question and objectives, method sketch, then review and rehearsal. Every week ends with something you can show a supervisor. When results arrive you hold a draft, not a blank page.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why the result gap is worth more than the score</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">UGC NET for the December 2026 cycle is scheduled from 14 December in computer-based mode, with CSIR-UGC NET dates also set in the NTA calendar. Results are expected around February 2027, so there is a gap of several weeks in which nothing is asked of you. Check ugcnet.nta.nic.in for your subject’s exact date and any change.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Here is why the gap matters. Under the UGC PhD regulations as many universities apply them, JRF-qualified candidates are selected on the interview alone, and other NET-qualified candidates are scored 70% on the NET score and 30% on the interview. Seats filled through university entrance tests also carry an interview. At a large number of universities that interview includes a presentation of your research proposal, and some ask for a synopsis with the application form. Your score is fixed on exam day. The proposal is the part you can still improve.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-43-1.webp" alt="The result gap between exam and results is about six weeks, enough to draft a proposal before interviews begin." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">The result gap: about six weeks between your last paper and the results.</figcaption>
+      </figure>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">Most scholars start the proposal only after the admission notice arrives. They then have days, not weeks, to refine it. A scholar who started in December has already thrown away two bad topics, found the real gap and rehearsed the talk. That is a quiet advantage, and it costs nothing but a calendar.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">The 6-week plan, week by week</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">This <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">PhD proposal plan</a> starts on Monday 21 December and ends on Sunday 31 January. Begin on your own day one if your paper falls later. The dates matter less than the order.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-43-2.webp" alt="Six weekly outputs build the proposal: idea note, literature map, gap, question and objectives, method, review." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Each week has one output. Skip a week and the next one gets harder.</figcaption>
+      </figure>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Week 1: the idea note</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Write one page with three headings: the area you care about, what is still unknown in it, and who would benefit from knowing. Write three candidate topics and keep the one you can explain to a non-specialist in two sentences. Do not worry about a supervisor yet. You are choosing a question, not a department.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Week 2: the literature map</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Collect 15 to 20 recent, relevant papers. Put them in a table with the question, the method, the finding and one limitation. Sort them into three or four themes. Read abstracts and conclusions first, and the full paper only when it earns it. Open every link as you go, so every reference in your list is one you have seen. Our guide to <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">checking that your references are real</a> takes ten minutes and saves you from a fabricated source later.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Week 3: the research gap</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">The gap is the sentence the whole proposal hangs from. Look at your table for what is missing: a context, a population, a method or a time period nobody has covered. Write it as one sentence. Then test it: could a reviewer say “this has been done”? If yes, narrow it or move on. Writing a clear <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">research gap and objectives</a> now will carry every later section.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Week 4: the question and the objectives</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Turn the gap into one main research question and three or four objectives that start with verbs such as examine, compare or assess. If your study is quantitative, add the hypotheses. Each objective should be answerable by something you can actually collect. If an objective cannot be answered by data you can reach, rewrite it now rather than in your second year.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Week 5: the method sketch</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Write half a page: design, data or participants, tools, how you will analyse it, and the ethical points. Then run a feasibility check. Could you do this in the time and with the access you realistically have? A modest method you can finish beats a brilliant one you cannot.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">Week 6: review and rehearse</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Assemble a two to three page draft, read it aloud, and build a five-minute talk with six to ten slides. Practise the question “Why this topic?” until the answer takes thirty seconds. Ask someone who has supervised or examined to read the draft, since a fresh pair of expert eyes finds the weak joint in a day. Then check your reference list one last time.</p>
+
+      <div class="bg-[#eef3fb] border border-[#2f5fb3] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#2f5fb3] uppercase mb-2">Copy-Paste Email to a Prospective Supervisor</span>
+        <blockquote class="italic border-l-2 border-[#2f5fb3] pl-4 text-neutral-700 font-serif">
+          “Dear Professor [name], I have appeared for UGC NET (December 2026) and am preparing a PhD proposal on [topic]. My one-page idea note is attached. Could you tell me whether this fits your group’s work, and what you would suggest I read next? Thank you for your time.”
+        </blockquote>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">What goes into a synopsis</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Searching for <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">synopsis writing India</a> guides will give you a dozen formats, because universities set their own. Some ask for a few hundred words, others for several pages, and many want a short talk as well. The sections below are the common core. Read your target university’s notification and trim or expand to match.</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-neutral-200 text-sm rounded-xl overflow-hidden">
+          <thead>
+            <tr class="bg-[#0f2a4a] text-white">
+              <th class="p-3.5 font-bold">Section</th>
+              <th class="p-3.5 font-bold">What it does</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-neutral-200 text-neutral-700">
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Title</td>
+              <td class="p-3.5">Names the topic, context and method in one line</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Background and problem</td>
+              <td class="p-3.5">Shows why the topic matters and what is unresolved</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Literature and gap</td>
+              <td class="p-3.5">Shows what is known and the specific thing that is missing</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Question and objectives</td>
+              <td class="p-3.5">States exactly what you will find out</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Methodology</td>
+              <td class="p-3.5">Shows how, with what data, and why it is feasible</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Expected contribution</td>
+              <td class="p-3.5">Says who can use the answer</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">References</td>
+              <td class="p-3.5">Shows you have read what you cite</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-neutral-500 italic mb-6">Formats and word limits differ by university. Always follow the notification you are applying under.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">One master proposal, tailored for each university</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">You do not need a new proposal for every department. You need a master proposal and a day of tailoring each time. The problem, the gap, the question and the core method stay the same. What changes is the fit with the faculty, the format and the opening paragraph.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-43-3.webp" alt="Keep the problem, gap, question and method fixed; tailor faculty fit, format and local context per university." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Keep the core fixed. Tailor the parts that show you chose this department.</figcaption>
+      </figure>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">Read the faculty pages of each department, find the one or two researchers whose work overlaps with yours, and say so in your opening paragraph. A proposal that names a department’s own work reads like a choice, not a mass mailing.</p>
+
+      <div class="bg-[#fdeeee] border border-[#d9534f] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#d9534f] uppercase mb-1">Don’t Do This</span>
+        <p>Don’t paste text or references from an AI tool into your proposal without checking them. Invented references and undeclared AI text both put your credibility at risk before you have started. Write the gap and the objectives in your own words, and open every source you cite.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">If the result does not go your way</h2>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Disappointing results hurt, but the proposal still works. Seats filled through university entrance tests also use an interview, the next NET cycle will come around, and a clear proposal is useful in every one of those routes. Work on it either way.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why we start with the proposal, not the score</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Most support for PhD aspirants is built around the exam: mock tests, answer keys, cut-off predictions. That space is crowded and the exam is over once you have sat it. The gap after the exam is the place where one more week of thinking changes the result. At LiftMyGrade we support your own work: you bring the idea, we give you a structure, a mentor’s eye and honest feedback. The topic, the gap and the writing stay yours. If you would like an expert to read your draft, look at our <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">PhD Thesis Guidance</a>, or <a href="https://www.liftmygrade.com/#contact" class="text-blue-600 underline font-medium hover:text-blue-800">book a free consultation</a> and bring your idea note. The ₹199 <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20I%20would%20like%20a%20Roadmap%20Plan%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-medium hover:text-blue-800">Roadmap Plan</a> is a good first step if you want a dated order of work for your own plan.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Once your proposal is approved, the next question is where to publish. Our <a href="https://www.liftmygrade.com/blogs/2027-publication-roadmap-journal-selection" class="text-blue-600 underline font-medium hover:text-blue-800">2027 publication roadmap</a> walks through choosing journals, and our guide to <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">checking your references</a> keeps your list clean from the start.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Frequently asked questions</h2>
+      <div class="space-y-4 mb-8">
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How do I write a PhD proposal in 6 weeks?</h3>
+          <p class="text-neutral-700">Give each week one job: an idea note, a literature map, the research gap, the question and objectives, a method sketch, then review and rehearsal. Each week should end with a page you could send to a supervisor. Do not start writing the full proposal on day one.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">What sections does an Indian PhD synopsis need?</h3>
+          <p class="text-neutral-700">Most ask for a title, background and problem, a literature review with the gap, objectives or research questions, methodology, expected contribution and references. Length and format differ by university, so follow the notification you are applying under.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">Can I use the same proposal for several universities?</h3>
+          <p class="text-neutral-700">Yes, as a master version. Keep the problem, gap, question and core method fixed, and tailor the faculty fit, the format, the word limit and the opening paragraph for each department. Never send one identical file to every university.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How many references are enough?</h3>
+          <p class="text-neutral-700">There is no fixed number. For a proposal, a common range is around 15 to 30 recent and relevant sources, but quality matters more than count. Make sure you have opened and read every one, and check that each reference is real.</p>
+        </div>
+      </div>
+
+      <div class="bg-[#0f2a4a] text-white p-6 rounded-2xl border border-[#0f2a4a] my-8 shadow-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#7ee0b4] mb-2">Want an Expert Eye on Your Proposal?</span>
+        <p class="mb-4 text-white/90 leading-relaxed">Send us your idea note and we will tell you where the gap is clearest and where it is thin. <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20would%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" class="text-[#7ee0b4] underline font-medium hover:text-white">Message us on WhatsApp</a>, or <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20I%20would%20like%20a%20Roadmap%20Plan%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="text-[#7ee0b4] underline font-medium hover:text-white">get the ₹199 Roadmap Plan</a> for a dated order of work.</p>
+        <a href="https://www.liftmygrade.com/#contact" class="inline-block bg-[#1fa971] text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-[#168a5c] transition-colors">Book a free consultation</a>
+      </div>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] p-5 rounded-xl my-6 text-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#117a52] mb-2">Keep Reading</span>
+        <div class="flex flex-wrap gap-x-3 gap-y-2 text-neutral-800">
+          <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">How to check whether your references are real</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/2027-publication-roadmap-journal-selection" class="text-blue-600 underline font-medium hover:text-blue-800">Your 2027 publication roadmap</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/thesis-submission-checklist" class="text-blue-600 underline font-medium hover:text-blue-800">Thesis due before the winter break?</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">Explore all services</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-neutral-200 text-xs text-neutral-500">
+        <p><strong>Sources:</strong> <a href="https://www.careerpower.in/news/ugc-net-december-notification-2026-out/" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">UGC NET December 2026 notification summary</a> · <a href="https://www.business-standard.com/amp/education/news/nta-exam-calendar-2026-27-new-dates-for-ugc-net-jee-main-cuet-pg-out-nc-126102700437_1.html" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">NTA exam calendar 2026-27 (Business Standard)</a> · <a href="https://theprint.in/india/education/ugc-revises-rules-for-phd-admission-40-seats-to-be-filled-in-entrance-test-apart-from-net-jrf/876357" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">UGC PhD admission rules (ThePrint)</a>.</p>
+      </div>
+    `
+  }
 ];
