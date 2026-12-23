@@ -3724,4 +3724,189 @@ export const blogs: BlogPost[] = [
       </div>
     `
   }
+,
+  {
+    id: "44",
+    slug: "thesis-ai-use-disclosure-statement",
+    title: "AI-Use Disclosure in Your Thesis: What to Declare, Where to Put It and What Supervisors Check",
+    metaTitle: "AI Use Disclosure Thesis: What to Declare | LiftmyGrade",
+    excerpt: "AI use disclosure thesis guide: what to declare, where to put it and what supervisors check, with a four-line template. Read the guide.",
+    author: "LiftmyGrade Editorial",
+    authorRole: "Admissions Strategy Team",
+    authorImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200",
+    category: "Thesis & Dissertation",
+    coverImage: "/blog/blog-44.webp",
+    date: "December 22, 2026",
+    content: `
+      <span class="inline-block bg-[#eaf8f1] text-[#117a52] text-xs font-bold font-sans px-3 py-1 rounded-full tracking-wide uppercase mb-4">THESIS · AI DISCLOSURE</span>
+
+      <div class="border-l-4 border-[#e8a13a] bg-[#fff6e6] p-5 rounded-r-xl my-6 text-lg text-neutral-800 leading-relaxed font-serif">
+        <p><strong>An honest AI declaration rarely sinks a thesis. A missing, vague or false one can.</strong> Most scholars fear the opposite: that a single honest line will make an examiner doubt every page. So they write nothing, or write so much that it reads like a confession. There is a third way, and it takes four lines.</p>
+      </div>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">This is how to write an <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">AI use disclosure thesis</a> examiners can trust: what to declare, where to put it and what your supervisor will actually look at. It takes about ten minutes, and it works whether you used AI for one paragraph or for ten chapters.</p>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#117a52] uppercase mb-1">Quick Answer</span>
+        <p>Declare in <strong>four lines</strong>: the tool (name, version, month), the task (what you used it for), the place (which sections) and the proof (how you checked the output). Put it where your university asks, which is often a declaration page, preface or methodology note. Follow your university’s own form first. Disclosure is a record of your process, not a confession.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why “how do I avoid detection?” is the wrong question</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Search for help with AI and your thesis and you will find one crowded conversation: how to lower an AI score, how to paraphrase past a detector, which tool to run last. Everyone is fighting in the same corner, and it is the corner where a scholar can lose the most. A detector score is an indicator, not proof. A high score on text you wrote yourself is possible, and a low score on text you did not write proves nothing.</p>
+      <p class="mb-4 text-neutral-700 leading-relaxed">There is a quieter question that almost nobody asks: what evidence shows that my process was honest? Supervisors and examiners cannot read your intent. They can read a declaration, a methodology note, a reference list that checks out and a draft history. Build those, and a flagged score becomes a conversation instead of an accusation.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">The rules are moving, and they differ by university. There is no single national rule we could verify for how to declare AI in an Indian thesis, and the UGC’s 2018 plagiarism regulations predate generative AI. Their core idea still applies: presenting work that is not your own as your own is plagiarism. Some universities now judge <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">undisclosed AI plagiarism</a> in the same way as copied text. Others are writing their own forms. The IISER Pune generative-AI guidelines, adopted in March 2026, ask for a “Generative AI Usage” statement in the thesis naming the kind of output and the model, and ask that any generated script be included. Journals follow bodies such as COPE: AI cannot be an author, and its use must be disclosed.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">The four-line declaration</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">A good declaration is short, specific and checkable. Four lines are enough.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-44-1.webp" alt="A clear AI declaration has four lines: the tool, the task, the place in the thesis, and proof you checked the output." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Tool, task, place, proof. If a reader can check each line, the declaration has done its job.</figcaption>
+      </figure>
+
+      <ul class="list-disc pl-6 mb-6 space-y-2 text-neutral-700">
+        <li><strong>Tool:</strong> the name, the version and the month you used it. The Open University’s doctoral guidance, one UK example, asks for the same details and for why and how it was used.</li>
+        <li><strong>Task:</strong> what you actually used it for. “To improve the grammar of Chapters 2 and 5” is useful. “AI helped me” is not.</li>
+        <li><strong>Place:</strong> the chapters or sections it touched, so a reader can find them.</li>
+        <li><strong>Proof:</strong> how you checked the output: every changed sentence compared with your own draft, every reference opened.</li>
+      </ul>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">Scholars worry about over-disclosure as much as under-disclosure, and the cure is the same: be exact. A declaration is a record, not a confession. List substantive uses, skip the apology and keep it to one short paragraph unless your university asks for more. If you are looking for an <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">AI declaration PhD thesis India</a> universities will accept, start with the university’s own form, then use the four lines above to fill it.</p>
+
+      <div class="bg-[#eef3fb] border border-[#2f5fb3] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#2f5fb3] uppercase mb-2">Copy-Paste Declaration</span>
+        <blockquote class="italic border-l-2 border-[#2f5fb3] pl-4 text-neutral-700 font-serif mb-3">
+          “AI-use declaration. I used [tool, version] in [month, year] to [task, for example improve the grammar of Chapters 2 and 5]. It did not generate the research questions, data, analysis or conclusions. I compared every changed sentence with my own draft and opened and verified every reference. I take full responsibility for the content of this thesis.”
+        </blockquote>
+        <p class="text-sm text-neutral-700"><strong>If you used nothing:</strong> “I declare that no generative AI was used in this thesis.”</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">What to declare: a plain rule</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">The rule of thumb is simple: if a tool shaped your words, ideas, analysis or sources, say so. Your university’s form may set a lower or higher bar, so confirm the wording with your supervisor in writing and keep the reply.</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-neutral-200 text-sm rounded-xl overflow-hidden">
+          <thead>
+            <tr class="bg-[#0f2a4a] text-white">
+              <th class="p-3.5 font-bold">What you did</th>
+              <th class="p-3.5 font-bold">Declare it?</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-neutral-200 text-neutral-700">
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Spell-check or basic grammar tools</td>
+              <td class="p-3.5"><strong class="text-[#2f5fb3]">Check the form.</strong> If it asks about any tool, list it</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Rewording or editing with a generative AI tool</td>
+              <td class="p-3.5"><strong class="text-[#1fa971]">Yes</strong></td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Brainstorming topics or questions with a chatbot</td>
+              <td class="p-3.5"><strong class="text-[#1fa971]">Yes</strong></td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Searching or summarising literature with an AI tool</td>
+              <td class="p-3.5"><strong class="text-[#1fa971]">Yes</strong>, and open every source</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Translation</td>
+              <td class="p-3.5"><strong class="text-[#1fa971]">Yes</strong></td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Code or analysis scripts</td>
+              <td class="p-3.5"><strong class="text-[#1fa971]">Yes</strong>, and include the script if the rules ask</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Drafting chapter text</td>
+              <td class="p-3.5"><strong class="text-[#a86d0a]">Only if your university allows it.</strong> Declare it and rewrite it in your own words</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">Inventing references, data or results</td>
+              <td class="p-3.5"><strong class="text-[#d9534f]">Never</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-neutral-500 italic mb-6">Rules vary by university and department. Confirm yours before you submit.</p>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">Notice that none of this asks you to stop using tools. Most policies are not trying to ban help. They are trying to make sure the thinking is yours and the record is honest.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Where to put it</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Start with the university. Many have a declaration or undertaking page, and IISER Pune places the statement in a subsection of the Contributions page. Where there is no form, a short statement in the preface or acknowledgements works. Use a methodology note for analysis, code or translation, and an appendix for prompts or scripts.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-44-2.webp" alt="Put the declaration where your university asks first, then preface, methodology note or appendix if the form is silent." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Your university’s form comes first. The other places fill the gaps.</figcaption>
+      </figure>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">If you later turn a chapter into a journal paper, follow the journal. COPE says AI tools cannot be authors and that authors who use them must say how and which tool was used. Journals usually ask for that in the methods, the acknowledgements or the cover letter, so read the author guidelines early. Our guide to <a href="https://www.liftmygrade.com/blogs/2027-publication-roadmap-journal-selection" class="text-blue-600 underline font-medium hover:text-blue-800">choosing a journal for 2027</a> shows how to shortlist before you write.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">What supervisors check</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Supervisors cannot see your screen. They check what they can see, and it is more predictable than you might think. Treat the sheet below as your <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">thesis integrity checklist</a> and run it before you send the final draft.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-44-3.webp" alt="Supervisors check that the declaration exists and matches the draft, the references are real, and you can explain it." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Five checks, all of them visible on the page.</figcaption>
+      </figure>
+
+      <p class="mb-4 text-neutral-700 leading-relaxed">Some institutions also run a similarity report and an AI-content indicator at submission. Supervisors then read the draft the way they always have: for voice, for consistency and for whether you can explain it. The reference check is the one scholars most often skip, and it is the easiest to fail quietly, so see our <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">10-minute guide to checking your references</a>. Then run the rest of your final checks from our <a href="https://www.liftmygrade.com/blogs/thesis-submission-checklist" class="text-blue-600 underline font-medium hover:text-blue-800">thesis submission checklist</a>.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Keep a simple process folder as you write: dated drafts, the tracked changes you accepted or rejected, the prompts behind anything substantial and your reference notes. It takes a few minutes a week, and it is the best answer to the question “how did you write this?” if anyone ever asks.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Who is responsible when AI gets it wrong?</h2>
+      <p class="mb-6 text-neutral-700 leading-relaxed">You are. COPE and the ICMJE recommendations say AI tools cannot be authors because they cannot take responsibility, and that humans are responsible for any submitted material that used AI. A thesis follows the same logic. A wrong claim or an invented reference belongs to the scholar, whichever tool introduced it. That is why the fourth line of the declaration, the proof, matters most.</p>
+
+      <div class="bg-[#fdeeee] border border-[#d9534f] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#d9534f] uppercase mb-1">Don’t Do This</span>
+        <p>Don’t tick “no AI used” if you used it, and don’t run AI text through a paraphraser or “humaniser” to hide it. A false declaration is a bigger problem than the use it conceals, and it can surface at a viva or an audit long after submission.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why we edit in tracked changes</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Most thesis support competes on the AI score: lower it, hide it, run it again. That space is crowded, and it moves the risk onto you. We work the other way. We edit your draft in tracked changes, so every change is visible and you accept or reject each one. That keeps your own voice and gives you a record of your process. Every project also comes with a reference/DOI verification report, so your list holds up when someone clicks. We guide and strengthen your own draft. The ideas, the writing and the authorship stay yours.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">If you want a second pair of eyes on your declaration or your reference list, <a href="https://www.liftmygrade.com/#contact" class="text-blue-600 underline font-medium hover:text-blue-800">book a free consultation</a> or <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-medium hover:text-blue-800">message us on WhatsApp</a>.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Frequently asked questions</h2>
+      <div class="space-y-4 mb-8">
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">What must an AI disclosure statement include?</h3>
+          <p class="text-neutral-700">At minimum: the tool’s name and version, what you used it for, which parts of the thesis it touched and how you checked the output. Your university’s form may ask for more, such as the date or the prompts, so follow it first.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">Does grammar-tool use need disclosure?</h3>
+          <p class="text-neutral-700">It depends on your university’s wording. Rewording or editing with a generative AI tool should be declared. Basic spell-check is usually not an issue, but if the form asks about any tool, list it. When unsure, ask your supervisor in writing and keep the reply.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">Who is responsible for AI errors in a thesis?</h3>
+          <p class="text-neutral-700">You are. COPE and the ICMJE recommendations place responsibility on the human author, because AI tools cannot take it. A wrong claim or a fabricated reference is yours to fix, so verify every reference and every claim an AI tool touched.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How is AI use checked by supervisors?</h3>
+          <p class="text-neutral-700">Mostly by reading: whether the declaration matches the draft, whether the voice is consistent, whether the references open and whether you can explain your methods and claims aloud. Some institutions also run a similarity report and an AI-content indicator, but an indicator is not proof, so drafts and tracked changes help you show your process.</p>
+        </div>
+      </div>
+
+      <div class="bg-[#0f2a4a] text-white p-6 rounded-2xl border border-[#0f2a4a] my-8 shadow-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#7ee0b4] mb-2">Not Sure What Your Declaration Should Say?</span>
+        <p class="mb-4 text-white/90 leading-relaxed">Send us your draft declaration and we will tell you where it is vague, and what your supervisor is likely to ask. <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener noreferrer" class="text-[#7ee0b4] underline font-medium hover:text-white">Message us on WhatsApp</a>, or <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20would%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" class="text-[#7ee0b4] underline font-medium hover:text-white">book a free call</a>.</p>
+        <a href="https://www.liftmygrade.com/#contact" class="inline-block bg-[#1fa971] text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-[#168a5c] transition-colors">Book a free consultation</a>
+      </div>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] p-5 rounded-xl my-6 text-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#117a52] mb-2">Keep Reading</span>
+        <div class="flex flex-wrap gap-x-3 gap-y-2 text-neutral-800">
+          <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">How to check whether your references are real</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/thesis-submission-checklist" class="text-blue-600 underline font-medium hover:text-blue-800">Thesis due before the winter break?</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/2027-publication-roadmap-journal-selection" class="text-blue-600 underline font-medium hover:text-blue-800">Your 2027 publication roadmap</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">Explore all services</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-neutral-200 text-xs text-neutral-500">
+        <p><strong>Sources:</strong> <a href="https://www.iiserpune.ac.in/storage/media-library/782fda7c-a253-4024-81f9-95c9f1745f2f.pdf" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">IISER Pune guidelines for generative AI usage (March 2026)</a> · <a href="https://university.open.ac.uk/students/research/services/position-statement-and-guidance-generative-ai-and-doctoral-education" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">Open University guidance on generative AI and doctoral education</a> · <a href="https://publicationethics.org/node/56046" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">COPE position statement on authorship and AI tools</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10365851" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">CMAJ on the ICMJE AI recommendations</a>.</p>
+      </div>
+    `
+  }
 ];
