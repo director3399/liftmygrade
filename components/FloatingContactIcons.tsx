@@ -4,7 +4,7 @@ import { Mail, MessageCircle } from "lucide-react";
 
 export default function FloatingContactIcons() {
   return (
-    <div className="fixed bottom-4 right-4 z-50 flex flex-col gap-3 md:hidden">
+    <div data-ph-placement="floating_icons" className="fixed bottom-4 right-4 z-50 flex flex-col gap-3 md:hidden">
       {/* Email Icon */}
       <a
         href="mailto:info@liftmygrade.com"

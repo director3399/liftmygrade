@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
+import posthog from "posthog-js";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -49,6 +50,13 @@ export default function ReadinessForm() {
 
   const watchStudyLevel = watch("studyLevel");
 
+  const hasStarted = useRef(false);
+  const handleFormFocus = () => {
+    if (hasStarted.current) return;
+    hasStarted.current = true;
+    posthog.capture("readiness_form_started");
+  };
+
   const onSubmit = async (data: FormData) => {
     try {
       const res = await fetch("/api/readiness", {
@@ -66,12 +74,14 @@ export default function ReadinessForm() {
       window.scrollTo({ top: document.getElementById('readiness-form-container')?.offsetTop || 0, behavior: "smooth" });
     } catch (error) {
       console.error("Submission error:", error);
+      posthog.capture("readiness_submission_failed");
       alert("Something went wrong. Please try again later.");
     }
   };
 
   const handleRestart = () => {
     reset();
+    hasStarted.current = false;
     setIsSubmitted(false);
     setSubmitData(null);
     window.scrollTo({ top: document.getElementById('readiness-form-container')?.offsetTop || 0, behavior: "smooth" });
@@ -98,7 +108,7 @@ export default function ReadinessForm() {
           </button>
         </div>
       ) : (
-        <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col" noValidate>
+        <form onSubmit={handleSubmit(onSubmit)} onFocus={handleFormFocus} className="flex flex-col" noValidate>
             
           <div className="space-y-12 animate-in fade-in slide-in-from-right-4 duration-300">
             {/* Section: Your Details */}
