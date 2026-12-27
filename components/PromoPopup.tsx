@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
+import posthog from "posthog-js";
 import { ArrowRight } from "./Icons";
 
 type Slide = {
@@ -66,6 +67,7 @@ export default function PromoPopup() {
         shown = true;
         setTimeout(() => {
           setIsOpen(true);
+          posthog.capture("promo_popup_shown");
           sessionStorage.setItem("promoPopupShown", "true");
           window.removeEventListener("scroll", handleScroll);
         }, 12000);
@@ -93,6 +95,7 @@ export default function PromoPopup() {
   }, [isOpen, slides.length]);
 
   const handleClose = () => {
+    posthog.capture("promo_popup_closed", { slide_id: slides[slideIndex].id });
     setIsOpen(false);
   };
 
@@ -104,6 +107,7 @@ export default function PromoPopup() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.35, ease: "easeOut" }}
+          data-ph-placement="promo_popup"
           className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6"
         >
           {/* Backdrop — lighter and minimal blur so underlying page content remains visible */}
