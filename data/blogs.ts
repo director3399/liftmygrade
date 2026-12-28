@@ -3909,4 +3909,202 @@ export const blogs: BlogPost[] = [
       </div>
     `
   }
+,
+  {
+    id: "45",
+    slug: "2027-publication-roadmap-journal-selection",
+    title: "Your 2027 Publication Roadmap: How to Choose Journals, Verify Indexing and Plan Q1 Submissions",
+    metaTitle: "2027 Publication Roadmap: Plan Q1 Submissions | LiftmyGrade",
+    excerpt: "2027 publication roadmap: choose journals by fit, verify indexing at the source and submit in Q1 with a backup. Get the dated plan.",
+    author: "LiftmyGrade Editorial",
+    authorRole: "Admissions Strategy Team",
+    authorImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200",
+    category: "Academic Publishing",
+    coverImage: "/blog/blog-45.webp",
+    date: "December 28, 2026",
+    content: `
+      <span class="inline-block bg-[#eaf8f1] text-[#117a52] text-xs font-bold font-sans px-3 py-1 rounded-full tracking-wide uppercase mb-4">PUBLISHING · RESEARCH ROADMAP</span>
+
+      <div class="border-l-4 border-[#e8a13a] bg-[#fff6e6] p-5 rounded-r-xl my-6 text-lg text-neutral-800 leading-relaxed font-serif">
+        <p><strong>By 31 March 2027 you will have either a submitted manuscript or one more file called final_v7.</strong> The difference is not talent, and it is rarely time. It is a dated plan, and you can build one before the year ends.</p>
+      </div>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">Choosing well matters more than it did. In November 2026, IEEE announced it was retracting roughly 1,400 conference papers linked to authorship-for-sale ads, and editors and universities now look as closely at where a paper appears as at what it says. A journal’s legitimacy is the first step of publishing, not an afterthought. This <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">2027 publication roadmap</a> takes the year one quarter at a time, with a dated task for every week of the first one.</p>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#117a52] uppercase mb-1">Quick Answer</span>
+        <p>Plan 2027 in quarters. In <strong>Q1</strong>, pick one manuscript, shortlist five journals, verify the top three in the index itself and submit by mid-March, with a backup journal named. Use <strong>Q2</strong> to wait well and answer reviewers, <strong>Q3</strong> to revise or redirect, and <strong>Q4</strong> to publish and start the next paper. Choose by fit, prove by index, plan by date.</p>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why “I’ll pick a journal later” costs you a quarter</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Most publishing advice is a list: the top journals, the fastest journals, the journals that are “easy to get into”. It is the most crowded corner of the topic, and a list cannot tell you which of those journals suits your paper or when to send it. A ranking also nudges you towards the same handful of venues as everyone else in your field.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">A roadmap starts with three questions instead. Does the journal fit your paper? Can you prove it is genuine? On what date will you submit? Picking the journal early matters because it shapes the draft: the word limit, the structure, the way you frame the contribution. A paper written for no one fits no one, and a mismatch of scope is a common reason for desk rejection.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-45-2.webp" alt="Choose a journal by fit, prove it is genuine in the index itself, and plan a dated submission with a backup." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">Fit, proof, date. A journal that fails any one of the three does not make your shortlist.</figcaption>
+      </figure>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">The 2027 plan at a glance</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">One manuscript out of the door per quarter beats five half-finished ones. Q1 gets one paper out of the folder. Q2 is for waiting well and answering reviewers. Q3 is for revising or redirecting, and Q4 is for publishing and starting the next. If you are still at proposal stage, start with our <a href="https://www.liftmygrade.com/blogs/ugc-net-phd-research-proposal-plan" class="text-blue-600 underline font-medium hover:text-blue-800">PhD proposal plan</a> and come back here when you have a draft.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-45-1.webp" alt="2027 plan: submit in Q1, wait and respond in Q2, revise or redirect in Q3, publish and start the next in Q4." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">The year in four quarters. Only Q1 needs a week-by-week plan, and that comes next.</figcaption>
+      </figure>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Q1, week by week</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Here is the first quarter in full. Every row ends with something you can check off.</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-neutral-200 text-sm rounded-xl overflow-hidden">
+          <thead>
+            <tr class="bg-[#0f2a4a] text-white">
+              <th class="p-3.5 font-bold">Dates</th>
+              <th class="p-3.5 font-bold">Step</th>
+              <th class="p-3.5 font-bold">What you finish</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-neutral-200 text-neutral-700">
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">4–10 Jan</td>
+              <td class="p-3.5">Pick the manuscript</td>
+              <td class="p-3.5">One paper and one sentence on its contribution</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">11–24 Jan</td>
+              <td class="p-3.5">Shortlist five journals</td>
+              <td class="p-3.5">A shortlist scored on fit</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">25 Jan–14 Feb</td>
+              <td class="p-3.5">Verify the top three</td>
+              <td class="p-3.5">Indexing and integrity confirmed at source</td>
+            </tr>
+            <tr class="bg-neutral-50/60 hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">15 Feb–7 Mar</td>
+              <td class="p-3.5">Format and finish</td>
+              <td class="p-3.5">Guideline-ready file, verified references, cover letter</td>
+            </tr>
+            <tr class="bg-white hover:bg-neutral-50">
+              <td class="p-3.5 font-medium">8–31 Mar</td>
+              <td class="p-3.5">Submit and log</td>
+              <td class="p-3.5">Submitted by 15 March, date recorded</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-neutral-500 italic mb-6">Dates assume you start on Monday 4 January. Shift every row if you start later; the order matters more than the dates.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">4–10 January: pick the manuscript</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Choose the paper that is closest to finished and has the clearest contribution. Do not start something new in January. Write one sentence that finishes “This paper shows that…”. If you cannot, that paper is not ready, and the next one on your list is.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">11–24 January: shortlist five journals</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Use this <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">journal selection guide</a>: read the last twelve months of titles for scope, check that papers there use methods and data like yours, confirm the article type and word limit, and ask who reads it. Score each journal on those four. Keep five, then trim to three for verification. The ₹199 <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20I%20would%20like%20a%20Journal%20Fit%20Report%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-medium hover:text-blue-800">Journal Fit Report</a> scores your paper against a journal you are considering, so you find out about a poor fit before you submit.</p>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">25 January–14 February: verify indexing</h3>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Do not trust the badge on a journal’s website. To <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">verify journal indexing</a>, go to the index itself.</p>
+      <ul class="list-disc pl-6 mb-4 space-y-2 text-neutral-700">
+        <li><strong>Scopus:</strong> search the ISSN on the free Scopus Sources page. Check that the title, publisher and ISSN match the journal’s site, that coverage runs to the current year, and that it is not marked discontinued. A journal can still appear in search results after it has been discontinued, and the downloadable source list has a tab for discontinued titles.</li>
+        <li><strong>Web of Science:</strong> search the Clarivate Master Journal List. Scopus and Web of Science are separate, so check each one you care about.</li>
+        <li><strong>DOAJ:</strong> for open-access journals, check the directory as a quality baseline.</li>
+        <li><strong>SCImago:</strong> a quick first check, but it updates once a year, so confirm on Scopus.</li>
+      </ul>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Then look at the journal itself: a real editorial board, a described review process, an author-guidelines page and a believable timeline. Use the journal URL listed in the index, not the first search result for its name, since fake sites copy real titles.</p>
+
+      <div class="bg-[#fdeeee] border border-[#d9534f] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#d9534f] uppercase mb-1">Don’t Do This</span>
+        <p>Don’t pay a fee or sign anything before you have verified the journal in the index. Scopus says it does not ask authors to pay for indexing, so treat any offer to sell you “guaranteed Scopus indexing”, or acceptance in a week, as a red flag. An invitation email is not an index.</p>
+      </div>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">15 February–7 March: format and finish</h3>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Reshape the paper to the author guidelines, and open every reference so the list is one you have seen. Our guide to <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">checking that references are real</a> takes ten minutes. If you used AI tools, check the journal’s policy and declare as it asks. COPE and similar bodies say AI cannot be an author and that its use must be disclosed, and our guide to <a href="https://www.liftmygrade.com/blogs/thesis-ai-use-disclosure-statement" class="text-blue-600 underline font-medium hover:text-blue-800">declaring AI use</a> shows how to word it.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Start the cover letter when you shortlist, not the night before. Writing it early forces you to say what is new and why this journal. Keep it to one page.</p>
+
+      <div class="bg-[#eef3fb] border border-[#2f5fb3] rounded-xl p-5 my-6 text-neutral-800">
+        <span class="block font-bold text-sm tracking-wide text-[#2f5fb3] uppercase mb-2">Copy-Paste Cover Letter Skeleton</span>
+        <blockquote class="italic border-l-2 border-[#2f5fb3] pl-4 text-neutral-700 font-serif">
+          “Dear Editor, we submit [title] for consideration in [journal]. The paper addresses [gap] using [method] and finds [one-sentence result]. It fits your scope because [one sentence tied to recent articles in the journal]. The work is original, is not under review elsewhere, and all authors have approved the submission. [Add any AI-use, data or ethics statements the journal asks for.] Yours sincerely, [name].”
+        </blockquote>
+      </div>
+
+      <h3 class="text-xl font-bold text-[#1C362B] mt-8 mb-3">8–31 March: submit and log</h3>
+      <p class="mb-6 text-neutral-700 leading-relaxed">Write your <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">Scopus submission plan</a> on one page: primary journal, backup journal, submission date and the date you will check the status. Aim to submit by 15 March, which leaves two weeks for portal problems and a missed file. Record the submission date, the manuscript number and the date of your first status check.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">How long to budget for peer review</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">This is the number that trips up most plans. “Peer review time” can mean the reviewer’s own working time, the time to a first decision, or the whole path to acceptance, and these are very different numbers.</p>
+
+      <figure class="my-8">
+        <img src="/blog/blog-45-3.webp" alt="Peer review can take 6 to 12 months: first decision, revision, re-review and publication each add time." class="w-full rounded-2xl shadow-sm border border-neutral-200 object-cover" />
+        <figcaption class="text-sm text-center mt-3 text-neutral-500">The path to acceptance has four parts. Add them up before you promise a date.</figcaption>
+      </figure>
+
+      <p class="mb-6 text-neutral-700 leading-relaxed">A 2024 analysis of 57 health-policy journals found a median of about 60 days to a first peer-reviewed decision and about 198 days to a final one, and full publication took from roughly 5.6 to 11.9 months across journals. Your field will differ, so check the journal’s own reported figures, such as the “Journal Insights” page many Elsevier journals publish, before you plan around a date. Budget 6 to 12 months from submission to acceptance when revisions are needed. Acceptance in under two weeks, with “peer review”, is a warning sign, not a bonus.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">After you submit: Q2 to Q4</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Q2 is for waiting well. Check your status on the date you wrote down, and send one polite query only if review has run well past the journal’s own typical time. Use the wait to start the next manuscript’s idea note. When the decision arrives, it will be one of three.</p>
+
+      <div class="grid md:grid-cols-3 gap-4 my-6">
+        <div class="bg-[#eaf8f1] border border-[#1fa971] p-4 rounded-xl">
+          <span class="block font-bold text-sm tracking-wide text-[#117a52] uppercase mb-1">If Reviewers Say Revise</span>
+          <p class="text-sm text-neutral-700">Answer every point in a table, politely, within two to four weeks. Say what changed and where.</p>
+        </div>
+        <div class="bg-[#fff6e6] border border-[#e8a13a] p-4 rounded-xl">
+          <span class="block font-bold text-sm tracking-wide text-[#a86d0a] uppercase mb-1">If It Is Rejected</span>
+          <p class="text-sm text-neutral-700">Read the reasons, fix what is fair, and send it to your backup journal within two weeks.</p>
+        </div>
+        <div class="bg-[#eef3fb] border border-[#2f5fb3] p-4 rounded-xl">
+          <span class="block font-bold text-sm tracking-wide text-[#2f5fb3] uppercase mb-1">If It Is Accepted</span>
+          <p class="text-sm text-neutral-700">Read the proofs line by line. Check names, affiliations and references before you approve them.</p>
+        </div>
+      </div>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Why we start from your calendar, not a journal list</h2>
+      <p class="mb-4 text-neutral-700 leading-relaxed">Most publication help competes on lists: top journals, fast journals, “guaranteed” journals. That space is crowded, and it is where scholars get hurt. We start from your manuscript and a calendar. The ₹199 <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20I%20would%20like%20a%20Journal%20Fit%20Report%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="text-blue-600 underline font-medium hover:text-blue-800">Journal Fit Report</a> checks how well your paper fits a journal you are considering. Our <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">Scopus Journal Submission Support</a> is for scholars who want help with the submission itself: formatting to the guidelines, a verified reference list and a clear cover letter.</p>
+      <p class="mb-6 text-neutral-700 leading-relaxed">We guide your own work. The ideas, the claims, the results and the authorship stay yours. We do not sell indexing, and we do not promise acceptance, because nobody honest can. If you want a second opinion on your shortlist, <a href="https://www.liftmygrade.com/#contact" class="text-blue-600 underline font-medium hover:text-blue-800">book a free consultation</a>.</p>
+
+      <h2 class="text-2xl font-bold text-[#1C362B] mt-10 mb-4">Frequently asked questions</h2>
+      <div class="space-y-4 mb-8">
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How do I plan publications for 2027?</h3>
+          <p class="text-neutral-700">Plan by quarter and by manuscript. In Q1 pick one paper, shortlist five journals, verify the top three in the index itself and submit by mid-March. Use Q2 to wait and respond, Q3 to revise or redirect, and Q4 to publish and start the next paper.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How do I verify Scopus indexing?</h3>
+          <p class="text-neutral-700">Search the journal’s ISSN on the free Scopus Sources page. Confirm that the title, publisher and ISSN match the journal’s website, that coverage runs to the current year and that it is not marked discontinued. Never rely on the badge on the journal’s own site.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">How long should I budget for peer review?</h3>
+          <p class="text-neutral-700">Plan 6 to 12 months from submission to acceptance if revisions are needed. A first decision commonly takes one to four months, and each revision round adds time. Check the journal’s own reported timings, and treat acceptance in under two weeks as a warning sign.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-[#1C362B] text-lg mb-1">When should I start the cover letter?</h3>
+          <p class="text-neutral-700">When you shortlist the journals. Writing it early forces you to state what is new and why this journal suits the paper. Draft it in February, adjust it for the final journal, and finish it before you submit.</p>
+        </div>
+      </div>
+
+      <div class="bg-[#0f2a4a] text-white p-6 rounded-2xl border border-[#0f2a4a] my-8 shadow-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#7ee0b4] mb-2">Want a Second Opinion on Your Shortlist?</span>
+        <p class="mb-4 text-white/90 leading-relaxed">Send us your abstract and the journal you are eyeing, and we will tell you how well they fit. <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20I%20would%20like%20a%20Journal%20Fit%20Report%20%28%E2%82%B9199%29." target="_blank" rel="noopener noreferrer" class="text-[#7ee0b4] underline font-medium hover:text-white">Get the ₹199 Journal Fit Report</a>, or <a href="https://wa.me/919147720702?text=Hi%20LiftMyGrade%2C%20I%20saw%20your%20post%20and%20would%20like%20to%20book%20a%20free%20call." target="_blank" rel="noopener noreferrer" class="text-[#7ee0b4] underline font-medium hover:text-white">message us on WhatsApp</a>.</p>
+        <a href="https://www.liftmygrade.com/#contact" class="inline-block bg-[#1fa971] text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-[#168a5c] transition-colors">Book a free consultation</a>
+      </div>
+
+      <div class="bg-[#eaf8f1] border border-[#1fa971] p-5 rounded-xl my-6 text-sm">
+        <span class="block font-bold text-xs uppercase tracking-widest text-[#117a52] mb-2">Keep Reading</span>
+        <div class="flex flex-wrap gap-x-3 gap-y-2 text-neutral-800">
+          <a href="https://www.liftmygrade.com/blogs/ugc-net-phd-research-proposal-plan" class="text-blue-600 underline font-medium hover:text-blue-800">UGC NET done? A 6-week plan for your PhD proposal</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/fake-citations-thesis-reference-check" class="text-blue-600 underline font-medium hover:text-blue-800">How to check whether your references are real</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/blogs/thesis-ai-use-disclosure-statement" class="text-blue-600 underline font-medium hover:text-blue-800">How to declare AI use in your thesis</a>
+          <span>·</span>
+          <a href="https://www.liftmygrade.com/services" class="text-blue-600 underline font-medium hover:text-blue-800">Explore all services</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-neutral-200 text-xs text-neutral-500">
+        <p><strong>Sources:</strong> <a href="https://blog.scopus.com/posts/is-a-title-indexed-in-scopus-a-reminder-to-check-before-you-publish" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">Scopus: is a title indexed in Scopus?</a> · <a href="https://casrai.org/guides/how-long-does-peer-review-take" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">CASRAI on peer-review timelines</a> · <a href="https://www.enago.com/articles/?p=57536" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">Enago on review timelines</a> · <a href="https://peerreviewcongress.org/abstract/review-and-publication-times-across-journals-publishing-on-health-policy/" target="_blank" rel="noopener noreferrer nofollow" class="text-blue-600 underline hover:text-blue-800">Peer Review Congress: review and publication times in health policy journals</a>.</p>
+      </div>
+    `
+  }
 ];
