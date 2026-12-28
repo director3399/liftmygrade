@@ -8,6 +8,7 @@ import { ArrowRight, CheckCircle2, ChevronLeft, ChevronRight } from "lucide-reac
 import { Instagram, Youtube, Facebook, Linkedin } from "./Icons";
 import { motion, AnimatePresence } from "framer-motion";
 import { useSearchParams } from "next/navigation";
+import posthog from "posthog-js";
 
 const schema = z.object({
   fullName: z.string().min(2, "Please enter your full name"),
@@ -84,6 +85,7 @@ export default function Contact2() {
 
     const isStepValid = await trigger(fieldsToValidate);
     if (isStepValid) {
+      posthog.capture("consultation_form_step_completed", { step: currentStep, total_steps: TOTAL_STEPS });
       setCurrentStep((prev) => Math.min(prev + 1, TOTAL_STEPS));
     }
   };
@@ -106,6 +108,7 @@ export default function Contact2() {
       setIsSubmitted(true);
     } catch (error) {
       console.error("Submission error:", error);
+      posthog.capture("consultation_submission_failed");
       alert("Something went wrong. Please try again later.");
     }
   };

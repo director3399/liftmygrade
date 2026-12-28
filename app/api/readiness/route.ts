@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import { sendEmail } from "@/lib/mail";
+import { getPostHogClient, getPostHogRequestContext } from "@/lib/posthog-server";
+import { logToPostHog } from "@/lib/posthog-logs";
 
 export async function POST(req: Request) {
   try {
@@ -95,8 +97,27 @@ export async function POST(req: Request) {
     });
 
     if (!success) {
+      logToPostHog(req, "error", "readiness lead email failed", { route: "/api/readiness" });
       return NextResponse.json({ error }, { status: 500 });
     }
+
+    logToPostHog(req, "info", "readiness lead email sent", { route: "/api/readiness" });
+
+    const posthog = getPostHogClient();
+    const context = getPostHogRequestContext(req);
+    posthog?.capture({
+      distinctId: context.distinctId,
+      event: "readiness_assessment_submitted",
+      properties: {
+        ...context.properties,
+        study_level: studyLevel,
+        country,
+        subject,
+        goal,
+        budget,
+      },
+    });
+    await posthog?.flush().catch(() => {});
 
     // Send confirmation email to the user
     await sendEmail({
@@ -127,6 +148,16 @@ export async function POST(req: Request) {
     return NextResponse.json({ success: true, data });
   } catch (error) {
     console.error("Readiness API Route Error:", error);
+    logToPostHog(req, "error", "readiness request failed", {
+      route: "/api/readiness",
+      error_type: error instanceof Error ? error.name : "unknown",
+    });
+    // A JSON parse error quotes the request body, which holds form fields
+    if (!(error instanceof SyntaxError)) {
+      await getPostHogClient()
+        ?.captureExceptionImmediate(error, getPostHogRequestContext(req))
+        .catch(() => {});
+    }
     return NextResponse.json(
       { error: "Internal Server Error" },
       { status: 500 }
